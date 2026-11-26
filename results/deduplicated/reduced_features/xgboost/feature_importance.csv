@@ -1,0 +1,11 @@
+feature,mean_abs_shap,units,sample_n
+GenHlth,0.6461947,log_odds,512
+Age,0.6078706,log_odds,512
+BMI,0.4244353,log_odds,512
+Sex,0.104473054,log_odds,512
+HvyAlcoholConsump,0.058631044,log_odds,512
+Veggies,0.025779748,log_odds,512
+PhysHlth,0.021343721,log_odds,512
+PhysActivity,0.018293532,log_odds,512
+Fruits,0.0137301935,log_odds,512
+Smoker,0.009301993,log_odds,512

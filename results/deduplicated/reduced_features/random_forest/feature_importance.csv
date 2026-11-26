@@ -1,0 +1,11 @@
+feature,mean_abs_shap,units,sample_n
+GenHlth,0.06687612342681282,probability,512
+Age,0.0559656537105626,probability,512
+BMI,0.05056024471046916,probability,512
+PhysHlth,0.010035682034417242,probability,512
+Sex,0.008847769464419107,probability,512
+PhysActivity,0.006535735136507455,probability,512
+HvyAlcoholConsump,0.005553868738849008,probability,512
+Veggies,0.0026969172449386077,probability,512
+Smoker,0.002079483729250799,probability,512
+Fruits,0.0014842360071626584,probability,512
